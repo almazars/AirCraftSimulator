@@ -16,6 +16,7 @@ Desktopová aplikace v **C# / WPF (.NET)** pro plánování a simulaci leteckýc
 
 Projekt je rozdělen do tří samostatných vrstev:
 
+```text
 AircraftSimulator/
 ├── AircraftSimulator.Domain/       # Čistá doménová logika bez závislosti na UI
 │   ├── Models/                     # Aircraft (+ 4 podtřídy), Airport, TerrainMap, SimulationScenario
