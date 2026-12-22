@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AircraftSimulator.Domain/AircraftSimulator.Domain.csproj" />
+  <Project Path="AirCraftSimulator.Tests/AircraftSimulator.Tests.csproj" />
+  <Project Path="AirCraftSimulator/AircraftSimulator.csproj" />
+</Solution>
